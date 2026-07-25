@@ -88,7 +88,12 @@ This project is fully ready for deployment on **Streamlit Community Cloud** or *
 Ensure that `app/data/movies.pkl` and `app/data/similarity.pkl` are generated before deployment or run the training script during the build process.
 
 ## Screenshots 📸
-*(Add screenshots of your application here)*
+<img width="1527" height="630" alt="image" src="https://github.com/user-attachments/assets/94dee7f5-3928-4a9d-83cb-83a1ef16c5b8" />
+
+<img width="1532" height="627" alt="image" src="https://github.com/user-attachments/assets/09e687f1-9a6e-4633-a3a2-cdba8e7cc39b" />
+
+<img width="1536" height="632" alt="image" src="https://github.com/user-attachments/assets/b1628368-f9d8-4a4c-97ac-f939979e73a6" />
+
 
 ## Future Improvements 🚀
 - Watchlist and Favorites functionality.
